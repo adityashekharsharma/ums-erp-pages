@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart UMS - University Management System</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-theme="ocean">
+  <nav class="navbar navbar-expand-lg fixed-top ums-navbar" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="#home" aria-label="Smart UMS Home">
+        <span class="brand-mark"><i class="bi bi-mortarboard-fill"></i></span>
+        <span class="brand-text">Smart<span>UMS</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#modules">Modules</a></li>
+          <li class="nav-item"><a class="nav-link" href="#admission">Admission</a></li>
+          <li class="nav-item"><a class="nav-link" href="#academics">Academics</a></li>
+          <li class="nav-item"><a class="nav-link" href="#exam">Examination</a></li>
+          <li class="nav-item"><a class="nav-link" href="#payroll">Payroll</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+          <div class="dropdown theme-dropdown">
+            <button class="btn theme-toggle-btn dropdown-toggle" id="themeDropdown" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-palette2"></i> Theme: <span id="themeLabel">Ocean Blue</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end theme-menu" aria-labelledby="themeDropdown">
+              <li><button class="dropdown-item theme-option active" type="button" data-theme="ocean" data-label="Ocean Blue"><span class="theme-swatch swatch-ocean"></span> Ocean Blue</button></li>
+              <li><button class="dropdown-item theme-option" type="button" data-theme="violet" data-label="Royal Violet"><span class="theme-swatch swatch-violet"></span> Royal Violet</button></li>
+              <li><button class="dropdown-item theme-option" type="button" data-theme="emerald" data-label="Emerald Mint"><span class="theme-swatch swatch-emerald"></span> Emerald Mint</button></li>
+              <li><button class="dropdown-item theme-option" type="button" data-theme="sunset" data-label="Sunset Gold"><span class="theme-swatch swatch-sunset"></span> Sunset Gold</button></li>
+            </ul>
+          </div>
+          <a class="btn btn-link login-link" href="login.html">Login</a>
+          <a class="btn btn-primary ums-btn-primary" href="#contact">Request Demo</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero-section" id="home">
+    <div class="academic-bg bg-cap"></div>
+    <div class="academic-bg bg-book"></div>
+    <div class="academic-bg bg-dome"></div>
+    <div class="container hero-container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <div class="hero-copy reveal">
+            <span class="eyebrow"><i class="bi bi-stars"></i> Next-Gen Campus ERP</span>
+            <h1>Next-Gen <span>University Management System</span> for smarter campuses.</h1>
+            <p>Centralize admissions, academics, employee records, payroll, examinations, student services, reports, and alerts in one role-based digital platform.</p>
+            <div class="hero-actions">
+              <a href="#modules" class="btn btn-brand">Explore Modules <i class="bi bi-arrow-right"></i></a>
+              <a href="#admission" class="btn btn-soft"><i class="bi bi-play-circle"></i> View Demo Flow</a>
+            </div>
+            <div class="hero-badges">
+              <span><i class="bi bi-layout-text-window"></i> 199+ Pages</span>
+              <span><i class="bi bi-layers"></i> 15+ Core Modules</span>
+              <span><i class="bi bi-shield-check"></i> Role-Based Access</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="dashboard-mockup reveal" data-delay="100">
+            <span class="floating-chip chip-left"><i class="bi bi-check-circle"></i> Admission Live</span>
+            <span class="floating-chip chip-right"><i class="bi bi-bell"></i> Smart Alerts</span>
+            <span class="floating-chip chip-bottom"><i class="bi bi-credit-card"></i> Payroll Processed</span>
+            <div class="mockup-top">
+              <span>University Overview</span>
+              <span class="live-dot">Live</span>
+            </div>
+            <div class="mockup-grid">
+              <div class="mini-card primary rotating-card">
+                <i class="bi bi-people"></i>
+                <small>Students</small>
+                <strong class="fade-value" data-values="42,860|43,124|43,890|44,210">42,860</strong>
+              </div>
+              <div class="mini-card rotating-card">
+                <i class="bi bi-person-badge"></i>
+                <small>Employees</small>
+                <strong class="fade-value" data-values="3,240|3,252|3,268|3,301">3,240</strong>
+              </div>
+              <div class="mini-card rotating-card">
+                <i class="bi bi-calendar-check"></i>
+                <small>Exams</small>
+                <strong class="fade-value" data-values="128|134|142|151">128</strong>
+              </div>
+              <div class="mini-card rotating-card">
+                <i class="bi bi-wallet2"></i>
+                <small>Fee Status</small>
+                <strong class="fade-value" data-values="86%|89%|91%|94%">86%</strong>
+              </div>
+            </div>
+            <div class="trend-card">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <b>Admission Trend</b><span class="success-text fade-value" data-values="+24%|+31%|+18%|+27%">+24%</span>
+              </div>
+              <div class="bars"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            </div>
+            <div class="queue-list">
+              <div><i class="bi bi-file-earmark-check"></i><span>Document verification queue</span><b class="fade-value" data-values="312|286|244|198">312</b></div>
+              <div><i class="bi bi-award"></i><span>Merit list generated</span><b class="fade-value" data-values="8|12|14|16">8</b></div>
+              <div><i class="bi bi-megaphone"></i><span>Notifications sent</span><b class="fade-value" data-values="18.4K|19.1K|20.3K|21.7K">18.4K</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+    <section class="role-section section-gap-sm">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="section-kicker"><i class="bi bi-person-workspace"></i> Built for every user role</div>
+          <h2>One platform for universities, colleges, faculty, students, and departments.</h2>
+          <p>Designed for role-wise access, approvals, daily operations, and real-time monitoring.</p>
+        </div>
+        <div class="role-grid reveal delay-1" id="roleGrid"></div>
+      </div>
+    </section>
+
+    <section class="stats-section section-gap-sm">
+      <div class="container">
+        <div class="stats-grid reveal" id="statsGrid"></div>
+      </div>
+    </section>
+
+    <section class="modules-section section-gap" id="modules">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="section-kicker"><i class="bi bi-boxes"></i> Core UMS modules</div>
+          <h2>Everything your university needs in one connected system.</h2>
+          <p>From master setup to admission, academics, payroll, exams, and student lifecycle management.</p>
+        </div>
+        <div class="row g-4 reveal delay-1" id="moduleCards"></div>
+      </div>
+    </section>
+
+    <section class="highlight-section section-gap">
+      <div class="container">
+        <div class="highlight-card reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-5">
+              <div class="section-kicker light"><i class="bi bi-cpu"></i> Smart centralized dashboard</div>
+              <h2>AI assisted university control center for real-time decisions.</h2>
+              <p>Track admissions, document verification, academics, exams, employee activities, payroll, reports, and notifications from one visual dashboard.</p>
+              <a class="btn btn-light" href="#capability">View Capability Matrix</a>
+            </div>
+            <div class="col-lg-7">
+              <div class="highlight-mini-grid" id="highlightGrid"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section section-gap-sm" id="masters">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="section-kicker"><i class="bi bi-sliders2"></i> Backend configuration</div>
+          <h2>Master setup for scalable university operations.</h2>
+          <p>Configure role mapping, location, course, subject, faculty, college, HR, payroll, scheme, and grant masters.</p>
+        </div>
+        <div class="module-detail-grid reveal delay-1" id="masterGrid"></div>
+      </div>
+    </section>
+
+    <section class="workflow-section section-gap" id="admission">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="section-kicker"><i class="bi bi-diagram-3"></i> Admission workflow</div>
+          <h2>Admission automation from registration to confirmation.</h2>
+          <p>Manage form submission, document upload, choice filling, verification, merit, seat allocation, allotment, fee, and payment reports.</p>
+        </div>
+        <div class="workflow-line reveal delay-1" id="admissionFlow"></div>
+        <div class="compact-card-grid reveal delay-2" id="admissionCards"></div>
+      </div>
+    </section>
+
+    <section class="detail-section section-gap-sm" id="academics">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 reveal">
+            <div class="section-kicker"><i class="bi bi-journal-bookmark"></i> Academics & community</div>
+            <h2>Lectures, attendance, syllabus, study material, transfer, diary, and calendar.</h2>
+            <p>Give faculty and students a connected academic workspace with attendance records, leave requests, notes, videos, transfer approvals, and event calendars.</p>
+            <div class="chat-preview">
+              <div class="chat-head"><i class="bi bi-chat-dots"></i> Community Discussion</div>
+              <div class="chat-msg left">New topic created for semester exam preparation.</div>
+              <div class="chat-msg right">Faculty shared lecture resources.</div>
+              <div class="chat-msg left">Students can discuss and track updates.</div>
+            </div>
+          </div>
+          <div class="col-lg-7 reveal delay-1">
+            <div class="compact-card-grid" id="academicCards"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section section-gap-sm" id="employee">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="section-kicker"><i class="bi bi-person-vcard"></i> Employee management</div>
+          <h2>Employee directory, ID cards, attendance, verification, and reports.</h2>
+        </div>
+        <div class="compact-card-grid reveal delay-1" id="employeeCards"></div>
+      </div>
+    </section>
+
+    <section class="workflow-section section-gap" id="payroll">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="section-kicker"><i class="bi bi-cash-stack"></i> Payroll workflow</div>
+          <h2>Complete payroll from salary setup to slip and reports.</h2>
+        </div>
+        <div class="workflow-line reveal delay-1" id="payrollFlow"></div>
+        <div class="compact-card-grid reveal delay-2" id="payrollCards"></div>
+      </div>
+    </section>
+
+    <section class="workflow-section section-gap" id="exam">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="section-kicker"><i class="bi bi-patch-check"></i> Exam management</div>
+          <h2>Exam lifecycle from setup to result and duplicate marksheet.</h2>
+        </div>
+        <div class="workflow-line reveal delay-1" id="examFlow"></div>
+        <div class="compact-card-grid reveal delay-2" id="examCards"></div>
+      </div>
+    </section>
+
+    <section class="student-section section-gap-sm">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="section-kicker"><i class="bi bi-person-lines-fill"></i> Student lifecycle</div>
+          <h2>Student directory, promotion, TC, migration, achievements, and schemes.</h2>
+        </div>
+        <div class="compact-card-grid reveal delay-1" id="studentCards"></div>
+      </div>
+    </section>
+
+    <section class="capability-section section-gap" id="capability">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="section-kicker"><i class="bi bi-table"></i> Capability matrix</div>
+          <h2>UMS capabilities across every major department.</h2>
+          <p>Accordion-based matrix for admissions, academics, employees, payroll, exams, student services, reports, and alerts.</p>
+        </div>
+        <div class="accordion capability-accordion reveal delay-1" id="capabilityAccordion"></div>
+      </div>
+    </section>
+
+    <section class="chips-section section-gap-sm">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="section-kicker"><i class="bi bi-tags"></i> Feature cloud</div>
+          <h2>199+ screens planned for complete digital campus operations.</h2>
+        </div>
+        <div class="feature-chips reveal delay-1" id="featureChips"></div>
+      </div>
+    </section>
+
+    <section class="device-section section-gap-sm">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 reveal">
+            <div class="section-kicker"><i class="bi bi-phone"></i> Multi-device ready</div>
+            <h2>Works beautifully on desktop, tablet, and mobile.</h2>
+            <p>Admins can monitor dashboards, faculty can update attendance, and students can access forms, results, notices, and documents from any device.</p>
+          </div>
+          <div class="col-lg-7 reveal delay-1">
+            <div class="device-mockups">
+              <div class="desktop-device"></div>
+              <div class="tablet-device"></div>
+              <div class="mobile-device"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="contact">
+      <div class="container">
+        <div class="cta-card reveal">
+          <h2>Ready to transform your university management?</h2>
+          <p>Centralized platform, role-based access, multi-college support, smart reports, and complete student-to-employee lifecycle workflows.</p>
+          <div class="cta-actions">
+            <a class="btn btn-light" href="#home">Request Demo <i class="bi bi-arrow-right"></i></a>
+            <a class="btn btn-outline-light" href="#modules">View Modules</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-section">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="footer-brand" href="#home"><span class="brand-mark"><i class="bi bi-mortarboard-fill"></i></span> SmartUMS</a>
+          <p>Premium University Management System for admissions, academics, payroll, exams, student services, reporting, and alerts.</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Product</h6>
+          <a href="#modules">Modules</a><a href="#capability">Matrix</a><a href="#admission">Admissions</a><a href="#exam">Exams</a>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Departments</h6>
+          <a href="#employee">Employee</a><a href="#payroll">Payroll</a><a href="#academics">Academics</a><a href="#contact">Support</a>
+        </div>
+        <div class="col-lg-4">
+          <h6>Contact</h6>
+          <p class="mb-1">Email: demo@smartums.edu</p>
+          <p class="mb-0">Phone: +91 00000 00000</p>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 SmartUMS. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Go to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UMS ERP Workspace</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-theme="ocean" class="erp-body">
+  <div class="erp-topbar">
+    <span>UMS Enterprises</span>
+    <span>Help Center · Status</span>
+  </div>
+
+  <header class="erp-header">
+    <button class="erp-brand erp-brand-home" id="erpLogoHome" type="button" title="Go to dashboard">
+      <span class="workspace-logo">N</span>
+      <div><b>UMS ERP</b><small>Workspace OS</small></div>
+    </button>
+    <div class="erp-search"><i class="bi bi-search"></i><input type="text" placeholder="Search Services, records, people..." id="erpSearch"></div>
+    <div class="erp-actions">
+      <div class="dropdown-shell">
+        <button class="header-action theme-dropdown-btn" id="themeBtn" type="button"><i class="bi bi-palette2"></i><span class="theme-label">Ocean Blue</span></button>
+        <div class="action-menu theme-menu-panel" id="themePanel">
+          <button class="theme-option active" data-theme="ocean" data-label="Ocean Blue"><span class="swatch swatch-ocean"></span>Ocean Blue</button>
+          <button class="theme-option" data-theme="violet" data-label="Royal Violet"><span class="swatch swatch-violet"></span>Royal Violet</button>
+          <button class="theme-option" data-theme="emerald" data-label="Emerald Mint"><span class="swatch swatch-emerald"></span>Emerald Mint</button>
+          <button class="theme-option" data-theme="sunset" data-label="Sunset Gold"><span class="swatch swatch-sunset"></span>Sunset Gold</button>
+        </div>
+      </div>
+      <button class="header-action" id="darkModeBtn" title="Dark Mode"><i class="bi bi-moon"></i></button>
+      <div class="dropdown-shell">
+        <button class="header-action" id="helpBtn" title="Help"><i class="bi bi-question-circle"></i></button>
+        <div class="action-menu mini-menu" id="helpPanel">
+          <b>Help & Support</b>
+          <a href="#"><i class="bi bi-life-preserver"></i> Help Center</a>
+          <a href="#"><i class="bi bi-file-earmark-text"></i> Documentation</a>
+          <a href="#"><i class="bi bi-headset"></i> Contact Support</a>
+        </div>
+      </div>
+      <div class="dropdown-shell">
+        <button class="header-action notify-dot" id="notifyBtn" title="Notifications"><i class="bi bi-bell"></i></button>
+        <div class="action-menu notification-panel" id="notificationPanel">
+          <b>Notifications</b>
+          <div><i class="bi bi-person-plus"></i><span>Admission verification queue updated</span></div>
+          <div><i class="bi bi-calendar-check"></i><span>Exam schedule ready for review</span></div>
+          <div><i class="bi bi-wallet2"></i><span>Fee reminders sent to students</span></div>
+          <div><i class="bi bi-cash-coin"></i><span>Payroll processed for this month</span></div>
+        </div>
+      </div>
+      <div class="dropdown-shell">
+        <button class="header-action" id="quickMenuBtn" title="Quick Menu"><i class="bi bi-grid"></i></button>
+        <div class="action-menu quick-menu-panel" id="quickMenuPanel">
+          <button data-shortcut="home"><i class="bi bi-house"></i><span>Dashboard</span></button>
+          <button data-shortcut="admission"><i class="bi bi-person-plus"></i><span>Admissions</span></button>
+          <button data-shortcut="academics"><i class="bi bi-journal-bookmark"></i><span>Academics</span></button>
+          <button data-shortcut="employee"><i class="bi bi-people"></i><span>Employees</span></button>
+          <button data-shortcut="payroll"><i class="bi bi-cash-stack"></i><span>Payroll</span></button>
+          <button data-shortcut="exam"><i class="bi bi-patch-check"></i><span>Exams</span></button>
+          <button data-shortcut="reports"><i class="bi bi-bar-chart"></i><span>Reports</span></button>
+          <button data-shortcut="settings"><i class="bi bi-gear"></i><span>Settings</span></button>
+        </div>
+      </div>
+      <div class="dropdown-shell">
+        <button class="user-chip" id="profileBtn"><span>A</span><b>admin</b><i class="bi bi-chevron-down"></i></button>
+        <div class="action-menu profile-panel" id="profilePanel">
+          <div class="profile-head"><span>A</span><div><b>admin</b><small>Administrator</small></div></div>
+          <a href="#"><i class="bi bi-person"></i> Profile</a>
+          <a href="#"><i class="bi bi-gear"></i> Settings</a>
+          <a href="login.html"><i class="bi bi-box-arrow-right"></i> Logout</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="erp-main">
+    <section class="workspace-hero" id="workspaceHero">
+      <div>
+        <span class="session-pill"><i class="bi bi-lightning-charge-fill"></i> Logged in via UMS SSO — session expires in 86 days</span>
+        <h1>Welcome, <span>Alex Lin</span></h1>
+        <p>Your unified workspace. Every service, every record — one tile away.</p>
+      </div>
+      <div class="workspace-hero-actions">
+        <button class="erp-outline"><i class="bi bi-download"></i> Export</button>
+        <button class="erp-primary" id="newRecordBtn"><i class="bi bi-plus-lg"></i> New Record</button>
+      </div>
+    </section>
+
+    <nav class="breadcrumb-row" id="breadcrumbRow"></nav>
+
+    <section class="compact-page-head" id="compactPageHead">
+      <button class="back-btn" id="backBtn"><i class="bi bi-arrow-left"></i> Back</button>
+      <div><h1 id="compactTitle">Page</h1><p id="compactSubtitle">Select a submodule to manage your workspace.</p></div>
+      <div class="compact-actions"><button class="erp-outline"><i class="bi bi-download"></i> Export</button><button class="erp-primary"><i class="bi bi-plus-lg"></i> New Record</button></div>
+    </section>
+
+    <section class="dashboard-widgets" id="dashboardWidgets">
+      <div class="widget-card"><i class="bi bi-grid-3x3-gap-fill"></i><span>Total Modules</span><b>12</b></div>
+      <div class="widget-card success"><i class="bi bi-check2-circle"></i><span>Active Services</span><b>86</b></div>
+      <div class="widget-card warning"><i class="bi bi-hourglass-split"></i><span>Pending Approvals</span><b>214</b></div>
+      <div class="widget-card rose"><i class="bi bi-bell-fill"></i><span>Notifications</span><b>18.4K</b></div>
+      <div class="widget-card purple"><i class="bi bi-people-fill"></i><span>Students</span><b>42,860</b></div>
+      <div class="widget-card teal"><i class="bi bi-person-badge-fill"></i><span>Employees</span><b>3,240</b></div>
+    </section>
+
+    <section class="service-toolbar" id="serviceToolbar">
+      <h2 id="servicesHeading">All Services</h2>
+      <button class="customize-btn" type="button">Customized Tiles <i class="bi bi-arrow-right"></i></button>
+    </section>
+
+    <section class="filter-tabs" id="filterTabs">
+      <button class="active" data-filter="Favourite"><i class="bi bi-star-fill"></i> Favourite</button>
+      <button data-filter="All">All</button>
+      <button data-filter="Academics">Academics</button>
+      <button data-filter="HR">HR</button>
+      <button data-filter="Finance">Finance</button>
+      <button data-filter="Operation">Operation</button>
+    </section>
+
+    <section class="service-grid" id="serviceGrid"></section>
+
+    <section class="management-screen" id="managementScreen">
+      <div class="management-tabs" id="managementTabs">
+        <button data-tab="user" class="active">User</button>
+        <button data-tab="role">Role</button>
+        <button data-tab="permissions">Role Permissions</button>
+        <button data-tab="assignments">User Assignment</button>
+      </div>
+      <div class="management-content" id="managementContent"></div>
+    </section>
+  </main>
+
+  <footer class="erp-footer">
+    <span>© 2026 UMS Systems — Enterprise Operating System</span>
+    <span>Privacy &nbsp; Terms &nbsp; Status</span>
+  </footer>
+
+  <div class="modal-backdrop-custom" id="modalBackdrop"></div>
+  <div class="form-modal" id="formModal"></div>
+  <div class="toast-msg" id="toastMsg"></div>
+
+  <button class="back-to-top" id="backToTop" type="button"><i class="bi bi-arrow-up"></i></button>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
